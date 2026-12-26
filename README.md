@@ -7,7 +7,7 @@
 - **[Για Windows: TeoDownloader_Setup.exe](https://github.com/kakaleasgr/teo-downloader/releases/latest/download/TeoDownloader_Setup.exe)** (Windows 10 / 11)
 - **[Για Android: TeoDownloader_Android.apk](https://github.com/kakaleasgr/teo-downloader/releases/latest/download/TeoDownloader_Android.apk)** (Android 7 και πάνω)
 
-<img src="img/pc.png" width="620" alt="Windows"> <img src="img/android.png" width="172" alt="Android">
+<img src="img/teo-downloader.png" width="100%" alt="Teo Downloader for Android and Windows">
 
 ## Τι κάνει
 
