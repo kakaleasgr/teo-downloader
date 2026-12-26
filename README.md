@@ -1,37 +1,29 @@
 # Teo Downloader
 
-Κατεβάζει βίντεο, ήχο, thumbnail και υπότιτλους σε Windows και Android. Δωρεάν, σε 6 γλώσσες: ελληνικά, αγγλικά, ρωσικά, γερμανικά, ισπανικά, γαλλικά.
+Download videos, audio, thumbnails and subtitles on Windows and Android. Free, in 6 languages: English, Greek, German, Russian, Spanish and French.
 
-## Λήψη
+## Download
 
-- **[Για Windows: TeoDownloader_Setup.exe](https://github.com/kakaleasgr/teo-downloader/releases/latest/download/TeoDownloader_Setup.exe)** (Windows 10 / 11)
-- **[Για Android: TeoDownloader_Android.apk](https://github.com/kakaleasgr/teo-downloader/releases/latest/download/TeoDownloader_Android.apk)** (Android 7 και πάνω)
+- **[For Windows: TeoDownloader_Setup.exe](https://github.com/kakaleasgr/teo-downloader/releases/latest/download/TeoDownloader_Setup.exe)** (Windows 10 / 11)
+- **[For Android: TeoDownloader_Android.apk](https://github.com/kakaleasgr/teo-downloader/releases/latest/download/TeoDownloader_Android.apk)** (Android 7 or later)
 
 <img src="img/teo-downloader.png" width="100%" alt="Teo Downloader for Android and Windows">
 
-## Τι κάνει
+## Features
 
-- YouTube (βίντεο, playlist, κανάλια), TikTok, Facebook, Instagram, X
-- Ανάλυση 360p έως 1080p, ήχος MP3 / M4A, υπότιτλοι, thumbnail
-- Όλα τα reels μιας σελίδας μαζί
-- Παρακολούθηση καναλιών για νέα βίντεο
+- YouTube (videos, playlists, channels), TikTok, Facebook, Instagram, X
+- 360p to 1080p video, MP3 / M4A audio, subtitles, thumbnails
+- Download all the reels of a page at once
+- Watch channels for new videos
 
-## Εγκατάσταση
+## Installation
 
-**Windows:** άνοιξε το αρχείο. Αν βγει το μπλε παράθυρο του Windows: «Περισσότερες πληροφορίες» → «Εκτέλεση».
+**Windows:** open the file. If the blue Windows window appears, click "More info" and then "Run anyway".
 
-**Android:** άνοιξε το .apk και επίτρεψε την εγκατάσταση από αυτή την πηγή.
+**Android:** open the .apk file and allow installation from this source.
 
-## English
+## Language
 
-Free video, audio, thumbnail and subtitle downloader for Windows and Android. It opens in the language of your device; change it with the **Language** button next to the name.
+The app opens in the language of your device. You can change it with the **Language** button next to the name.
 
-**Русский:** бесплатная программа для скачивания видео, звука и субтитров. Язык меняется кнопкой **Language**.
-
-**Deutsch:** kostenloser Downloader für Videos, Audio und Untertitel. Sprache über **Language** ändern.
-
-**Español:** descargador gratuito de vídeos, audio y subtítulos. Cambia el idioma con **Language**.
-
-**Français :** téléchargeur gratuit de vidéos, audio et sous-titres. Changez la langue avec **Language**.
-
-<sub>Η εφαρμογή στέλνει μία φορά τη μέρα, ανώνυμα, έναν τυχαίο αριθμό, την έκδοση και το είδος της συσκευής, για να μετριούνται οι χρήστες. Κατέβαζε μόνο ό,τι έχεις δικαίωμα να κατεβάσεις.</sub>
+<sub>Once a day, the app anonymously sends a random number, its version and the type of device, so that users can be counted. Only download content you have the right to download.</sub>
