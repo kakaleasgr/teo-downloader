@@ -1,6 +1,6 @@
 # Teo Downloader
 
-Κατεβάζει βίντεο, ήχο, thumbnail και υπότιτλους σε Windows και Android. Δωρεάν, στα ελληνικά και στα αγγλικά.
+Κατεβάζει βίντεο, ήχο, thumbnail και υπότιτλους σε Windows και Android. Δωρεάν, σε 6 γλώσσες: ελληνικά, αγγλικά, ρωσικά, γερμανικά, ισπανικά, γαλλικά.
 
 ## Λήψη
 
@@ -24,6 +24,14 @@
 
 ## English
 
-Free video, audio and subtitle downloader for Windows and Android. Press **ENG** next to the name to switch to English.
+Free video, audio, thumbnail and subtitle downloader for Windows and Android. It opens in the language of your device; change it with the **Language** button next to the name.
+
+**Русский:** бесплатная программа для скачивания видео, звука и субтитров. Язык меняется кнопкой **Language**.
+
+**Deutsch:** kostenloser Downloader für Videos, Audio und Untertitel. Sprache über **Language** ändern.
+
+**Español:** descargador gratuito de vídeos, audio y subtítulos. Cambia el idioma con **Language**.
+
+**Français :** téléchargeur gratuit de vidéos, audio et sous-titres. Changez la langue avec **Language**.
 
 <sub>Η εφαρμογή στέλνει μία φορά τη μέρα, ανώνυμα, έναν τυχαίο αριθμό, την έκδοση και το είδος της συσκευής, για να μετριούνται οι χρήστες. Κατέβαζε μόνο ό,τι έχεις δικαίωμα να κατεβάσεις.</sub>
